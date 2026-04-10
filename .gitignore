@@ -1,0 +1,25 @@
+# Maven build folders
+target/
+
+# jpackage output folder (The compiled .exe and runtime)
+SaaS-Simulator/
+
+# Ignore the testing sandbox completely
+test-sandbox/
+
+# Failsafe: Ignore outputs if they accidentally drop in the root folder
+*.pdf
+*.fo
+STRICT-SAAS-LOG.txt
+
+# IDE configuration folders
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
